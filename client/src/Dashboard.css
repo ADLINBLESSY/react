@@ -1,0 +1,105 @@
+.dashboard-container{
+  min-height:100vh;
+  background:black;
+  padding:40px;
+  font-family:Arial, sans-serif;
+}
+
+/* Navbar */
+
+.dashboard-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+.dashboard-nav h2{
+  color:white;
+  font-size:32px;
+}
+
+.dashboard-nav a{
+  text-decoration:none;
+  color:white;
+  background:red;
+  padding:12px 20px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.dashboard-nav a:hover{
+  background:darkred;
+}
+
+/* Title */
+
+.dashboard-title{
+  color:white;
+  text-align:center;
+  font-size:60px;
+  margin-bottom:30px;
+}
+
+/* Search Box */
+
+.search-box{
+  width:100%;
+  padding:15px;
+  margin-bottom:30px;
+  border:none;
+  outline:none;
+  font-size:18px;
+  border-radius:10px;
+  background:#222;
+  color:white;
+}
+
+/* Table */
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:30px;
+}
+
+th,
+td{
+  padding:20px;
+  text-align:center;
+  border:1px solid #444;
+}
+
+th{
+  background:red;
+  color:white;
+  font-size:20px;
+}
+
+tr{
+  background:#111;
+  color:white;
+  transition:0.3s;
+}
+
+tr:hover{
+  background:#222;
+}
+
+/* Delete Button */
+
+.delete-btn{
+  padding:10px 15px;
+  background:red;
+  color:white;
+  border:none;
+  cursor:pointer;
+  border-radius:5px;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.delete-btn:hover{
+  background:darkred;
+  transform:scale(1.05);
+}

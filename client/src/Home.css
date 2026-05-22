@@ -1,0 +1,122 @@
+/* FULL PAGE */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  overflow-x:hidden;
+}
+
+/* HOME PAGE */
+
+.home{
+  width:100%;
+  min-height:100vh;
+
+  background-image:
+  linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+  url('/bg.jpg');
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  color:white;
+}
+
+/* TOP TITLE */
+
+.logo{
+  text-align:center;
+  font-size:28px;
+  font-weight:bold;
+  padding-top:20px;
+  color:white;
+  text-shadow:0 0 10px black;
+}
+
+/* NAVBAR */
+
+.navbar{
+  margin-top:25px;
+  border-top:1px solid rgba(255,255,255,0.3);
+  border-bottom:1px solid rgba(255,255,255,0.3);
+  padding:18px 0;
+}
+
+.nav-links{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  font-size:22px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#00bfff;
+}
+
+/* CENTER CONTENT */
+
+.hero{
+  min-height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.title{
+  font-size:80px;
+  font-weight:800;
+  line-height:1.1;
+  color:white;
+  text-shadow:0 0 10px black;
+}
+
+.line{
+  width:120px;
+  height:3px;
+  background:white;
+  margin:30px 0;
+}
+
+.subtitle{
+  font-size:28px;
+  line-height:1.6;
+  color:#f1f1f1;
+  text-shadow:0 0 8px black;
+}
+
+/* BUTTON */
+
+.btn{
+  margin-top:40px;
+  padding:18px 55px;
+  background:transparent;
+  border:2px solid white;
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:white;
+  color:black;
+}
